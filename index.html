@@ -334,7 +334,8 @@ footer{padding:6px 0 16px}
     fx.width=innerWidth*dpr; fx.height=innerHeight*dpr; pt.width=innerWidth*dpr; pt.height=innerHeight*dpr;
     W=Math.min($("wrap").clientWidth-20,440);
     var beltH=60, by=80, cupTop=by+beltH+8, cupH=26, gap=6;
-    H=cupTop+4.5*(cupH+gap);
+    // Becherreihen sichtbar: bei 7 Blockreihen nur 3½, damit die Blöcke größer werden
+    H=cupTop+((grid&&grid.length>=7)?3.5:4.5)*(cupH+gap);
     cv.width=W*dpr; cv.height=H*dpr; cv.style.height=H+"px"; cv.style.width=W+"px";
     var rr=beltH/2-14, yc=by+beltH/2, x0=8+beltH/2, x1=W-8-beltH/2, a=x1-x0;
     G={by:by,beltH:beltH,rr:rr,yc:yc,x0:x0,x1:x1,a:a,L:2*a+2*Math.PI*rr,cupTop:cupTop,cupH:cupH,gap:gap};
