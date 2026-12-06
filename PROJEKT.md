@@ -55,7 +55,12 @@ Kein Server-Speicher. Im Browser (`localStorage`):
 - Mögliche Erweiterungen: Pause-Knopf, kurze Anleitung in Level 1, Vibration, Hell/Dunkel-Umschalter, Töne.
 - Effekte auf älteren Handys auf Flüssigkeit prüfen.
 
+## Stolperfallen
+- Die allgemeine Regel `button{min-height:44px}` trifft auch die Blöcke (sind Buttons). Bei 7 Reihen werden die Zellen auf dem Handy kleiner als 44 px – darum hat `.block` ausdrücklich `min-height:0`, sonst werden die Blöcke gestreckt und überdecken sich.
+- Wurde auf GitHub direkt etwas geändert, lokal vor dem Push `git pull --rebase`.
+
 ## Änderungsprotokoll
 - 24.11.2026: Veröffentlicht auf murmeln.rinner.at; erstes rinner.at-Projekt mit Git-Deployment (Pilot).
 - 24.11.2026: Levelauswahl (1–142 frei), Rückfrage bei „Neu starten“, Schrift lokal, Service Worker lädt Seite zuerst aus dem Netz (v10).
 - 24.11.2026: Grafik überarbeitet – Farbwelten, Hintergrund, Partikeleffekte, Combo, Konfetti, Zahnräder, Füllwarnung, Glasmurmeln (v11).
+- 06.12.2026: Blöcke bei Levels mit 7 Reihen nicht mehr verzerrt (`min-height:0` für `.block`) (v12).
